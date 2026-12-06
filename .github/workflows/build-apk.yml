@@ -1,4 +1,4 @@
-: [ main ]
+main ]
   workflow_dispatch:
 
 jobs:
@@ -25,4 +25,4 @@ jobs:
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: sheru-game-apk
+          name: sheru-game-apk.
