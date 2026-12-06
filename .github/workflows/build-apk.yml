@@ -1,4 +1,4 @@
-name: Build Android APK
+ APK
 
 on:
   push:
@@ -28,11 +28,5 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          mkdir -p build/android
-          godot --headless --verbose --export-debug "Android" build/android/sheru-game.apk
-
-      - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: sheru-game-apk
+          mkdir -p build          name: sheru-game-apk
           path: build/android/sheru-game.apk.
